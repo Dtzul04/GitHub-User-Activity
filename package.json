@@ -1,0 +1,13 @@
+{
+  "name": "github-user-activity",
+  "version": "1.0.0",
+  "main": "github-user-activity.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node github-user-activity.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
